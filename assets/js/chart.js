@@ -55,26 +55,35 @@ var options = {
       
 
         // chart2 
-        var options = {
+var options = {
           series: [44, 55, 13, 43, 22],
           chart: {
-          width:430,
-          type: 'pie',
-        },
-        labels: ['Team A', 'Team B', 'Team C', 'Team D', 'Team E'],
-        responsive: [{
-          breakpoint: 480,
-          options: {
-            chart: {
-              width: 350,
-            },
-            legend: {
-              position: 'bottom'
+            width: '100%',
+            height: 350,
+            type: 'pie',
+            fontFamily: 'Cairo, sans-serif'
+          },
+          colors: ['#fc6076', '#4f46e5', '#0ea5e9', '#10b981', '#f59e0b'],
+          labels: ['Team A', 'Team B', 'Team C', 'Team D', 'Team E'],
+          stroke: {
+            width: 2,
+            colors: ['#ffffff']
+          },
+          legend: {
+            position: 'bottom'
+          },
+          responsive: [{
+            breakpoint: 480,
+            options: {
+              chart: {
+                height: 300
+              },
+              legend: {
+                position: 'bottom'
+              }
             }
-          }
-        }]
+          }]
         };
-
         var chart = new ApexCharts(document.querySelector("#chart1"), options);
         chart.render();
 

@@ -1,132 +1,176 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>New Post</title>
-    <link rel="stylesheet" href="assets/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/bootstrap.css">
-    <link rel="stylesheet" href="assets/css/my lib.css">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/datatables.min.css">
-    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdn.ckeditor.com/ckeditor5/48.0.0/ckeditor5.css">
-    <style>
-        .ck-editor__editable{
-            height: 350px !important;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Post</title>
+  <link rel="stylesheet" href="assets/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/bootstrap.css">
+  <link rel="stylesheet" href="assets/css/my lib.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/datatables.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.ckeditor.com/ckeditor5/48.0.0/ckeditor5.css">
+  <style>
+    .ck-editor__editable {
+      height: 350px !important;
+    }
+  </style>
 </head>
+
 <body>
-    <div class="main-wrapper">
-        <nav class="fixed-top">
-            <header class="header d-flex justify-content-between py-1">
-                <div class="right-header d-flex align-items-center gap-3">
-                    <div class="logo d-none d-md-block">
-                        <a href="index.html">لوحة تحكم المكتبة</a>
-                    </div>
-                    <div class="px-3">
-                        <a href="#"><i class="fa-solid fa-chart-bar" id="sidebar-toggle"></i></a>
-                    </div>
-                    <form class="d-none d-md-block">
-                        <input class="form-control "   type="text" name="" id="" placeholder="  اكتب اسم الكتاب للبحث عنه">
-                    </form>
+  <div class="main-wrapper">
+    <nav class="fixed-top">
+      <header class="header d-flex justify-content-between py-1">
+        <div class="right-header d-flex align-items-center gap-3">
+          <div class="logo d-none d-md-block">
+            <a href="index.html">لوحة تحكم المكتبة</a>
+          </div>
+          <div class="px-3">
+            <a href="#"><i class="fa-solid fa-chart-bar" id="sidebar-toggle"></i></a>
+          </div>
+          <form class="d-none d-md-block">
+            <input class="form-control " type="text" name="" id="" placeholder="  اكتب اسم الكتاب للبحث عنه">
+          </form>
+        </div>
+        <div class="left-header d-flex align-items-center gap-3 px-3">
+          <div class="icons d-flex gap-3">
+            <a href="index.html"><i class="fa-regular fa-house"></i></a>
+            <div class="message-container position-relative envelope" id="message-container">
+              <i class="fa-regular fa-envelope"></i>
+              <div class="message-area position-absolute text-end" id="message-area">
+                <div class="message-header d-flex justify-content-between align-items-center px-3">
+                  <h3>أحدث الرسائل</h3>
+                  <span class="badge bg-white text-danger rounded-pill fw-bold">5 جديدة</span>
                 </div>
-                <div class="left-header d-flex align-items-center gap-3 px-3">
-                 <div class="icons d-flex gap-3">
-                       <a href="index.html"><i class="fa-regular fa-house"></i></a>
-
-                       <div class="message-container position-relative envelope " id="message-container">
-                        <i class="fa-regular fa-envelope"></i>
-                        <ul class="message-area position-absolute text-center" id="message-area">
-                          <div class="message-header">
-                            <h3>أحدث الرسائل</h3>
-                          </div>
-                            <li class="d-flex justify-content-between align-items-center">
-                              <div class="d-flex align-items-center gap-2">
-                                 <div class="spinner-grow text-success " style="width: 10px; height: 10px;" role="status">
-                                  <span class="visually-hidden">فعال</span>
-                                 </div>
-                                <img width="50" src="assets/images/term11.jpg" alt="">
-                                <h4>داليدا عيسى </h4>
-                              </div>
-                              <i class="fa-regular fa-comment "></i>
-                            </li>
-                            <li class="d-flex justify-content-between align-items-center">
-                              <div class="d-flex align-items-center gap-2">
-                                 <div class="spinner-grow text-danger  " style="width: 10px; height: 10px; " role="status">
-                                  <span class="visually-hidden">فعال</span>
-                                 </div>
-                                <img width="50" src="assets/images/term12.jpg" alt="">
-                                <h4> بتول اسماعيل</h4>
-                              </div>
-                              <i class="fa-regular fa-comment "></i>
-                            </li>
-                            <li class="d-flex justify-content-between align-items-center">
-                              <div class="d-flex align-items-center gap-2">
-                                 <div class="spinner-grow text-success " style="width: 10px; height: 10px; " role="status">
-                                  <span class="visually-hidden">فعال</span>
-                                 </div>
-                                <img width="50" src="assets/images/term7.jpg" alt="">
-                                <h4> عبد اللله الخالد</h4>
-                              </div>
-                              <i class="fa-regular fa-comment "></i>
-                            </li>
-                            <li class="d-flex justify-content-between align-items-center">
-                              <div class="d-flex align-items-center gap-2">
-                                 <div class="spinner-grow text-success " style="width: 10px; height: 10px;" role="status">
-                                  <span class="visually-hidden">فعال</span>
-                                 </div>
-                                <img width="50" src="assets/images/term13.jpg" alt="">
-                                <h4> سارة محمد</h4>
-                              </div>
-                              <i class="fa-regular fa-comment "></i>
-                            </li>
-                            <li class="d-flex justify-content-between align-items-center">
-                              <div class="d-flex align-items-center gap-2">
-                                 <div class="spinner-grow text-danger " style="width: 10px; height: 10px;" role="status">
-                                  <span class="visually-hidden">فعال</span>
-                                 </div>
-                                <img width="50" src="assets/images/term14.jpg" alt="">
-                                <h4>شهد حسام </h4>
-                              </div>
-                              <i class="fa-regular fa-comment "></i>
-                            </li>
-                            <div class="p-1">
-                              <a href="" style="font-size: 20px;">كافة الرسائل</a>
-                            </div>
-                        </ul>
-                       </div>
-                       <a href="" class="position-relative bell"><i class="fa-regular fa-bell"></i></a>
-                       <a href="" class="position-relative comment"><i class="fa-regular fa-comment"></i></a>
-                 </div>
-                            
-                     <div class=" profile-container avater position-relative" id="profile-container">
-                        <img  src="assets/images/term12.jpg" alt="">
-                        <ul class="profile-area position-absolute" id="profile-area">
-                          <div class="profile-header">
-                            <h3>الملف الشخصي </h3>
-                          </div>
-                          <li><img src="assets/images/term12.jpg" class="mb-3" alt=""></li>
-                          <h4>مريم أحمد</h4>
-                          
-                        </ul>
+                <ul>
+                  <li class="d-flex justify-content-between align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="position-relative flex-shrink-0">
+                        <img src="assets/images/term11.jpg" alt="داليدا عيسى">
+                        <span class="position-absolute bottom-0 end-0 bg-success border border-2 border-white"
+                          style="width: 11px; height: 11px; border-radius: 50%;"></span>
+                      </div>
+                      <div>
+                        <h4>داليدا عيسى</h4>
+                        <span class="d-block text-muted" style="font-size: 12px;">استفسار حول استعارة كتاب</span>
+                      </div>
                     </div>
-                       
-
-
-
-                     <a href="" data-bs-toggle="offcanvas" data-bs-target="#user-online" aria-controls="offcanvasExample"><i class="fa-solid fa-bars-staggered active-user " ></i></a>
+                    <span class="text-muted flex-shrink-0" style="font-size: 11px;">5 د</span>
+                  </li>
+                  <li class="d-flex justify-content-between align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="position-relative flex-shrink-0">
+                        <img src="assets/images/term12.jpg" alt="بتول اسماعيل">
+                        <span class="position-absolute bottom-0 end-0 bg-danger border border-2 border-white"
+                          style="width: 11px; height: 11px; border-radius: 50%;"></span>
+                      </div>
+                      <div>
+                        <h4>بتول اسماعيل</h4>
+                        <span class="d-block text-muted" style="font-size: 12px;">طلب تمديد مدة الإعارة</span>
+                      </div>
+                    </div>
+                    <span class="text-muted flex-shrink-0" style="font-size: 11px;">18 د</span>
+                  </li>
+                  <li class="d-flex justify-content-between align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="position-relative flex-shrink-0">
+                        <img src="assets/images/term7.jpg" alt="عبد الله الخالد">
+                        <span class="position-absolute bottom-0 end-0 bg-success border border-2 border-white"
+                          style="width: 11px; height: 11px; border-radius: 50%;"></span>
+                      </div>
+                      <div>
+                        <h4>عبد الله الخالد</h4>
+                        <span class="d-block text-muted" style="font-size: 12px;">تأكيد استلام الطلب الجديد</span>
+                      </div>
+                    </div>
+                    <span class="text-muted flex-shrink-0" style="font-size: 11px;">1 س</span>
+                  </li>
+                  <li class="d-flex justify-content-between align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="position-relative flex-shrink-0">
+                        <img src="assets/images/term13.jpg" alt="سارة محمد">
+                        <span class="position-absolute bottom-0 end-0 bg-success border border-2 border-white"
+                          style="width: 11px; height: 11px; border-radius: 50%;"></span>
+                      </div>
+                      <div>
+                        <h4>سارة محمد</h4>
+                        <span class="d-block text-muted" style="font-size: 12px;">مراجعة تقييم الرواية الجديدة</span>
+                      </div>
+                    </div>
+                    <span class="text-muted flex-shrink-0" style="font-size: 11px;">3 س</span>
+                  </li>
+                  <li class="d-flex justify-content-between align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="position-relative flex-shrink-0">
+                        <img src="assets/images/term14.jpg" alt="شهد حسام">
+                        <span class="position-absolute bottom-0 end-0 bg-danger border border-2 border-white"
+                          style="width: 11px; height: 11px; border-radius: 50%;"></span>
+                      </div>
+                      <div>
+                        <h4>شهد حسام</h4>
+                        <span class="d-block text-muted" style="font-size: 12px;">سؤال عن توفر نسخة ورقية</span>
+                      </div>
+                    </div>
+                    <span class="text-muted flex-shrink-0" style="font-size: 11px;">أمس</span>
+                  </li>
+                </ul>
+                <div class="p-2 border-top text-center bg-light">
+                  <a href="#" class="d-inline-block text-danger fw-bold" style="font-size: 14px;">عرض كافة الرسائل</a>
                 </div>
-            </header>
-        </nav>
-        <div class="sidebar" style="z-index: 10000;" id="sidebar">
+              </div>
+            </div>
+
+            <a href="" class="position-relative bell"><i class="fa-regular fa-bell"></i></a>
+            <a href="" class="position-relative comment"><i class="fa-regular fa-comment"></i></a>
+          </div>
+
+          <div class=" profile-container avater position-relative" id="profile-container">
+            <img src="assets/images/term12.jpg" alt="">
+            <div class="profile-area position-absolute" id="profile-area">
+              <div class="profile-header">
+                <h3>الملف الشخصي</h3>
+              </div>
+              <div class="px-3 text-center">
+                <img src="assets/images/term12.jpg" class="mb-2" alt="مريم أحمد">
+                <h4>مريم أحمد</h4>
+                <span class="d-block text-muted" style="font-size: 13px;">مديرة المكتبة</span>
+              </div>
+              <ul class="profile-menu mt-3 pt-2 px-2 border-top text-end">
+                <li>
+                  <a href="#" class="d-flex align-items-center gap-2 px-3 py-2 rounded-2 text-dark">
+                    <i class="fa-regular fa-user text-secondary"></i>
+                    <span>بيانات الحساب</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="d-flex align-items-center gap-2 px-3 py-2 rounded-2 text-dark">
+                    <i class="fa-solid fa-gear text-secondary"></i>
+                    <span>الإعدادات العامة</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="d-flex align-items-center gap-2 px-3 py-2 rounded-2 text-danger">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <span>تسجيل الخروج</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <a href="" data-bs-toggle="offcanvas" data-bs-target="#user-online" aria-controls="offcanvasExample"><i
+              class="fa-solid fa-bars-staggered active-user "></i></a>
+        </div>
+      </header>
+    </nav>
+<div class="sidebar" style="z-index: 1020;" id="sidebar">
             <div class="profile">
                 <img width="80" src="assets/images/term12.jpg" alt="">
                 <h3>مريم أحمد</h3>
             </div>
             <ul class="ul-sidebar">
-               <li class="mb-2 active">
+               <li class="mb-2">
                  <i class="fa-solid fa-house-chimney-user fs-5"></i>
                  <a href="index.html" class="m-r-10">الصفحة الرئيسية</a>
                </li>
@@ -144,269 +188,282 @@
                </li>
                <li class="mb-2">
                  <i class="fa-solid fa-users fs-5"></i>
-                 <a href="" class="m-r-10">كافة الزبائن </a>
+                 <a href="allcustomer.html" class="m-r-10">كافة الزبائن </a>
                </li>
-                <li class="mb-2">
+               <li class="mb-2 active">
                  <i class="fa-solid fa-blog fs-5"></i>
                  <a href="blog.html" class="m-r-10">المدونة  </a>
                </li>
-               <li class="mb-2">
-                 <i class="fa-solid fa-chalkboard-teacher fs-5"></i>
-                 <a href="" class="m-r-10">المؤلفين</a>
-               </li>
-               <li class="mb-2">
-                 <i class="fa-solid fa-user fs-5 "></i>
-                 <a href="" class="m-r-10">المستعيرين </a>
-               </li>
-               <li class="mb-2">
-                 <i class="fa-solid fa-gear fs-5"></i>
-                 <a href="" class="m-r-10">الإعدادات </a>
-               </li>
-               <li class="mb-2">
-                 <i class="fa-solid fa-key fs-5"></i>
-                 <a href="" class="m-r-10">الصلاحيات </a>
-               </li>
-            </ul>
-        </div>
-        <div class="content p-3" id="content">
-          <div class="inner-content">
-            <div class="container-fluid">
-              <div class="row">
-                <div class="col">
-                    <div class="card p-2">   
-                        <form action="">
-                            <div class="row">
-                                <div class="col-md-6">
-                                    <label for="" class="mb-1">اسم المقال:</label>
-                                    <input type="text" class="form-control" placeholder="اكتب اسم المقال">
-                                </div>
-                                <div class="col-md-6">
-                                    <label for="" class="mb-1">الاسم اللطيف:</label>
-                                    <input type="text" class="form-control" placeholder="اكتب الاسم اللطيف ">
-                                </div>
-                            </div>
-                            <div class="row mt-3"  >
-                                <div class="col-md-6">
-                                    <label for="" class="mb-1">التصنيف :</label>
-                                
-                                  <select class="form-select" id="floatingSelect" aria-label="Floating label select example">
-                                     <option selected disabled>الرجاء اختيار التصنيف</option>
-                                     <option value="1">سياسية</option>
-                                     <option value="2">اقتصادية</option>
-                                     <option value="3">دينية</option>
-                                     <option value="3">فنية</option>
-                                     <option value="3">ثقافية</option>
-                                     <option value="3">علمية</option>
-                                  </select>
-                                 
-                                </div>
-                                <div class="col-md-6">
-                                    <label for="" class="mb-1">التاغات :</label>
-                                    <select class="js-example-basic-multiple form-select" name="states[]" multiple="multiple">
-                                      <option value="AL">Alabama</option>
-                                      <option value="WY">Wyoming</option>
-                                      <option value="WY">Wyoming</option>
-                                      <option value="WY">Wyoming</option>
-                                      <option value="WY">Wyoming</option>
-                                    </select>                                
-                                </div>
-                            </div>
-                             <div class="row mt-3">
-                            <div class="col-md-6">
-                                <div class="mb-3 ">
-                                <label for="formFile" class="form-label mb-1">تحميل صورة المقال:</label>
-                                <input class="form-control" type="file" id="formFile">
-                               </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="mb-3 ">
-                                <label for="formFile" class="form-label mb-1">تحميل صورة البنر:</label>
-                                <input class="form-control" type="file" id="formFile">
-                               </div>
-                            </div>
-                        </div>
-                        <div class="">
-                            <textarea name="editor" id="editor" class="form-control"></textarea>
-                        </div>
-                        </form>
-                        <div class="d-flex gap-2">
-                <button class="btn btn-primary btn-modal1 mt-3">حفظ</button>
-                <button class="btn btn-primary btn-modal2 mt-3">إلغاء</button>
-              </div>
-                    </div>
-                </div>
-                
-              </div>
-             
+        <li class="mb-2">
+          <i class="fa-solid fa-chalkboard-teacher fs-5"></i>
+          <a href="" class="m-r-10">المؤلفين</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-user fs-5 "></i>
+          <a href="" class="m-r-10">المستعيرين </a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-gear fs-5"></i>
+          <a href="" class="m-r-10">الإعدادات </a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-key fs-5"></i>
+          <a href="" class="m-r-10">الصلاحيات </a>
+        </li>
+      </ul>
+    </div>
+    <div class="content p-3 p-md-4" id="content">
+      <div class="inner-content">
+        <div class="container-fluid px-0">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+            <div>
+              <h2 class="fw-bold mb-1" style="font-size: 22px; color: #0f172a;">إضافة تدوينة جديدة</h2>
+              <p class="text-muted mb-0" style="font-size: 14px;">أدخل بيانات المقال وحدد التصنيف والوسوم ومحتوى النشر
+              </p>
             </div>
+            <a href="blog.html"
+              class="btn btn-light border d-inline-flex align-items-center gap-2 px-3 py-2 fw-semibold">
+              <i class="fa-solid fa-arrow-right"></i>
+              <span>العودة للمدونة</span>
+            </a>
+          </div>
+          <div class="card p-3 p-md-4">
+            <form action="">
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label for="postTitle" class="form-label fw-semibold mb-1">اسم المقال:</label>
+                  <input type="text" id="postTitle" class="form-control" placeholder="اكتب اسم المقال">
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="postSlug" class="form-label fw-semibold mb-1">الاسم اللطيف:</label>
+                  <input type="text" id="postSlug" class="form-control" placeholder="اكتب الاسم اللطيف">
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="floatingSelect" class="form-label fw-semibold mb-1">التصنيف:</label>
+                  <select class="form-select" id="floatingSelect" aria-label="اختر التصنيف">
+                    <option selected disabled>الرجاء اختيار التصنيف</option>
+                    <option value="1">سياسية</option>
+                    <option value="2">اقتصادية</option>
+                    <option value="3">دينية</option>
+                    <option value="4">فنية</option>
+                    <option value="5">ثقافية</option>
+                    <option value="6">علمية</option>
+                  </select>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="postTags" class="form-label fw-semibold mb-1">التاغات (الوسوم):</label>
+                  <select id="postTags" class="js-example-basic-multiple form-select" name="states[]"
+                    multiple="multiple">
+                    <option value="reading">قراءة</option>
+                    <option value="review">مراجعة كتاب</option>
+                    <option value="self-dev">تنمية ذاتية</option>
+                    <option value="literature">أدب</option>
+                    <option value="tech">تقنية</option>
+                  </select>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="postImage" class="form-label fw-semibold mb-1">تحميل صورة المقال:</label>
+                  <input class="form-control" type="file" id="postImage">
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="bannerImage" class="form-label fw-semibold mb-1">تحميل صورة البنر:</label>
+                  <input class="form-control" type="file" id="bannerImage">
+                </div>
+                <div class="col-12">
+                  <label for="editor" class="form-label fw-semibold mb-2">محتوى المقال:</label>
+                  <textarea name="editor" id="editor" class="form-control"></textarea>
+                </div>
+              </div>
+              <div class="d-flex flex-wrap justify-content-end gap-2 mt-4 pt-3 border-top">
+                <a href="blog.html" class="btn btn-light border px-4 py-2 fw-semibold">إلغاء</a>
+                <button type="submit"
+                  class="btn btn-modal2 text-white px-4 py-2 fw-bold shadow-sm d-inline-flex align-items-center gap-2">
+                  <i class="fa-solid fa-check"></i>
+                  <span>حفظ التدوينة</span>
+                </button>
+              </div>
+            </form>
           </div>
         </div>
+      </div>
     </div>
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-<!-- user-online list  -->
-<div class="offcanvas offcanvas-end" tabindex="-1" id="user-online" aria-labelledby="offcanvasExampleLabel">
-  <div class="offcanvas-header">
-    <h5 class="offcanvas-title" id="offcanvasExampleLabel">المستخدمين النشطين</h5>
-    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
   </div>
-  <div class="offcanvas-body">
-   <div class="item-side-menu d-flex mb-3">
-    <div class="avater-info position-relative">
-      <div class="spinner-grow text-success user-grow" style="width: 10px; height: 10px; margin-left: 2px;" role="status">
-       <span class="visually-hidden">فعال</span>
+
+  <!-- user-online list  -->
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="user-online" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header border-bottom bg-light py-3 justify-content-between">
+    <div class="d-flex align-items-center gap-2">
+      <h5 class="offcanvas-title fw-bold mb-0" id="offcanvasExampleLabel">المستخدمين النشطين</h5>
+      <span class="badge bg-success rounded-pill">9 متصل</span>
+    </div>
+    <button type="button" class="btn-close m-0" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body p-3">
+   <div class="item-side-menu d-flex mb-2">
+    <div class="avater-info">
+      <div class="position-relative flex-shrink-0">
+        <img class="user-online-img" src="assets/images/term1.jpg" alt="سالي عبود">
+        <span class="position-absolute bottom-0 end-0 bg-success border border-2 border-white" style="width: 11px; height: 11px; border-radius: 50%;"></span>
       </div>
-      <img class="user-online-img" src="assets/images/term1.jpg" alt="">
-      <h3>سالي عبود</h3>
+      <div>
+        <h3>سالي عبود</h3>
+        <span class="d-block text-success" style="font-size: 12px;">متصل الآن</span>
+      </div>
     </div>
     <div class="contact-info">
-      <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
-      <i class="fa-brands fa-facebook-messenger massenger-icon"></i>
+      <a href="#" class="contact-btn" aria-label="WhatsApp"><i class="fa-brands fa-square-whatsapp whatsapp-icon"></i></a>
+      <a href="#" class="contact-btn" aria-label="Messenger"><i class="fa-brands fa-facebook-messenger massenger-icon"></i></a>
     </div>
    </div>
-   <div class="item-side-menu d-flex mb-3">
-    <div class="avater-info position-relative">
-      <div class="spinner-grow text-success user-grow" style="width: 10px; height: 10px; margin-left: 2px;" role="status">
-       <span class="visually-hidden">فعال</span>
+   <div class="item-side-menu d-flex mb-2">
+    <div class="avater-info">
+      <div class="position-relative flex-shrink-0">
+        <img class="user-online-img" src="assets/images/man.jpg" alt="كريم حسين">
+        <span class="position-absolute bottom-0 end-0 bg-success border border-2 border-white" style="width: 11px; height: 11px; border-radius: 50%;"></span>
       </div>
-      <img class="user-online-img" src="assets/images/man.jpg" alt="">
-      <h3>كريم حسين </h3>
+      <div>
+        <h3>كريم حسين</h3>
+        <span class="d-block text-success" style="font-size: 12px;">متصل الآن</span>
+      </div>
     </div>
     <div class="contact-info">
-      <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
-      <i class="fa-brands fa-facebook-messenger massenger-icon"></i>
+      <a href="#" class="contact-btn" aria-label="WhatsApp"><i class="fa-brands fa-square-whatsapp whatsapp-icon"></i></a>
+      <a href="#" class="contact-btn" aria-label="Messenger"><i class="fa-brands fa-facebook-messenger massenger-icon"></i></a>
     </div>
    </div>
-   <div class="item-side-menu d-flex mb-3">
-    <div class="avater-info position-relative">
-      <div class="spinner-grow text-success user-grow" style="width: 10px; height: 10px; margin-left: 2px;" role="status">
-       <span class="visually-hidden">فعال</span>
+   <div class="item-side-menu d-flex mb-2">
+    <div class="avater-info">
+      <div class="position-relative flex-shrink-0">
+        <img class="user-online-img" src="assets/images/photografic1.jpg" alt="حمزة حمود">
+        <span class="position-absolute bottom-0 end-0 bg-success border border-2 border-white" style="width: 11px; height: 11px; border-radius: 50%;"></span>
       </div>
-      <img class="user-online-img" src="assets/images/photografic1.jpg" alt="">
-      <h3>حمزة حمود </h3>
+      <div>
+        <h3>حمزة حمود</h3>
+        <span class="d-block text-success" style="font-size: 12px;">متصل الآن</span>
+      </div>
     </div>
     <div class="contact-info">
-      <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
-      <i class="fa-brands fa-facebook-messenger massenger-icon"></i>
+      <a href="#" class="contact-btn" aria-label="WhatsApp"><i class="fa-brands fa-square-whatsapp whatsapp-icon"></i></a>
+      <a href="#" class="contact-btn" aria-label="Messenger"><i class="fa-brands fa-facebook-messenger massenger-icon"></i></a>
     </div>
    </div>
-   <div class="item-side-menu d-flex mb-3">
-    <div class="avater-info position-relative">
-      <div class="spinner-grow text-success user-grow" style="width: 10px; height: 10px; margin-left: 2px;" role="status">
-       <span class="visually-hidden">فعال</span>
+   <div class="item-side-menu d-flex mb-2">
+    <div class="avater-info">
+      <div class="position-relative flex-shrink-0">
+        <img class="user-online-img" src="assets/images/term3.jpg" alt="عيسى طنوس">
+        <span class="position-absolute bottom-0 end-0 bg-success border border-2 border-white" style="width: 11px; height: 11px; border-radius: 50%;"></span>
       </div>
-      <img class="user-online-img" src="assets/images/term3.jpg" alt="">
-      <h3>عيسى طنوس</h3>
+      <div>
+        <h3>عيسى طنوس</h3>
+        <span class="d-block text-success" style="font-size: 12px;">متصل الآن</span>
+      </div>
     </div>
     <div class="contact-info">
-      <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
-      <i class="fa-brands fa-facebook-messenger massenger-icon"></i>
+      <a href="#" class="contact-btn" aria-label="WhatsApp"><i class="fa-brands fa-square-whatsapp whatsapp-icon"></i></a>
+      <a href="#" class="contact-btn" aria-label="Messenger"><i class="fa-brands fa-facebook-messenger massenger-icon"></i></a>
     </div>
    </div>
-   <div class="item-side-menu d-flex mb-3">
-    <div class="avater-info position-relative">
-      <div class="spinner-grow text-success user-grow" style="width: 10px; height: 10px; margin-left: 2px;" role="status">
-       <span class="visually-hidden">فعال</span>
+   <div class="item-side-menu d-flex mb-2">
+    <div class="avater-info">
+      <div class="position-relative flex-shrink-0">
+        <img class="user-online-img" src="assets/images/term8.jpg" alt="المى عباس">
+        <span class="position-absolute bottom-0 end-0 bg-success border border-2 border-white" style="width: 11px; height: 11px; border-radius: 50%;"></span>
       </div>
-      <img class="user-online-img" src="assets/images/term8.jpg" alt="">
-      <h3>المى عباس </h3>
+      <div>
+        <h3>المى عباس</h3>
+        <span class="d-block text-success" style="font-size: 12px;">متصل الآن</span>
+      </div>
     </div>
     <div class="contact-info">
-      <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
-      <i class="fa-brands fa-facebook-messenger massenger-icon"></i>
+      <a href="#" class="contact-btn" aria-label="WhatsApp"><i class="fa-brands fa-square-whatsapp whatsapp-icon"></i></a>
+      <a href="#" class="contact-btn" aria-label="Messenger"><i class="fa-brands fa-facebook-messenger massenger-icon"></i></a>
     </div>
    </div>
-   <div class="item-side-menu d-flex mb-3">
-    <div class="avater-info position-relative">
-      <div class="spinner-grow text-success user-grow" style="width: 10px; height: 10px; margin-left: 2px;" role="status">
-       <span class="visually-hidden">فعال</span>
+   <div class="item-side-menu d-flex mb-2">
+    <div class="avater-info">
+      <div class="position-relative flex-shrink-0">
+        <img class="user-online-img" src="assets/images/term6.jpg" alt="نوار محمود">
+        <span class="position-absolute bottom-0 end-0 bg-success border border-2 border-white" style="width: 11px; height: 11px; border-radius: 50%;"></span>
       </div>
-      <img class="user-online-img" src="assets/images/term6.jpg" alt="">
-      <h3> نوار محمود </h3>
+      <div>
+        <h3>نوار محمود</h3>
+        <span class="d-block text-success" style="font-size: 12px;">متصل الآن</span>
+      </div>
     </div>
     <div class="contact-info">
-      <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
-      <i class="fa-brands fa-facebook-messenger massenger-icon"></i>
+      <a href="#" class="contact-btn" aria-label="WhatsApp"><i class="fa-brands fa-square-whatsapp whatsapp-icon"></i></a>
+      <a href="#" class="contact-btn" aria-label="Messenger"><i class="fa-brands fa-facebook-messenger massenger-icon"></i></a>
     </div>
    </div>
-   <div class="item-side-menu d-flex mb-3">
-    <div class="avater-info position-relative">
-      <div class="spinner-grow text-success user-grow" style="width: 10px; height: 10px; margin-left: 2px;" role="status">
-       <span class="visually-hidden">فعال</span>
+   <div class="item-side-menu d-flex mb-2">
+    <div class="avater-info">
+      <div class="position-relative flex-shrink-0">
+        <img class="user-online-img" src="assets/images/term9.jpg" alt="نايا محمد">
+        <span class="position-absolute bottom-0 end-0 bg-success border border-2 border-white" style="width: 11px; height: 11px; border-radius: 50%;"></span>
       </div>
-      <img class="user-online-img" src="assets/images/term9.jpg" alt="">
-      <h3>نايا محمد</h3>
+      <div>
+        <h3>نايا محمد</h3>
+        <span class="d-block text-success" style="font-size: 12px;">متصل الآن</span>
+      </div>
     </div>
     <div class="contact-info">
-      <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
-      <i class="fa-brands fa-facebook-messenger massenger-icon"></i>
+      <a href="#" class="contact-btn" aria-label="WhatsApp"><i class="fa-brands fa-square-whatsapp whatsapp-icon"></i></a>
+      <a href="#" class="contact-btn" aria-label="Messenger"><i class="fa-brands fa-facebook-messenger massenger-icon"></i></a>
     </div>
    </div>
-   <div class="item-side-menu d-flex mb-3">
-    <div class="avater-info position-relative">
-      <div class="spinner-grow text-success user-grow" style="width: 10px; height: 10px; margin-left: 2px;" role="status">
-       <span class="visually-hidden">فعال</span>
+   <div class="item-side-menu d-flex mb-2">
+    <div class="avater-info">
+      <div class="position-relative flex-shrink-0">
+        <img class="user-online-img" src="assets/images/term2.jpg" alt="مها العلي">
+        <span class="position-absolute bottom-0 end-0 bg-success border border-2 border-white" style="width: 11px; height: 11px; border-radius: 50%;"></span>
       </div>
-      <img class="user-online-img" src="assets/images/term2.jpg" alt="">
-      <h3> مها العلي </h3>
+      <div>
+        <h3>مها العلي</h3>
+        <span class="d-block text-success" style="font-size: 12px;">متصل الآن</span>
+      </div>
     </div>
     <div class="contact-info">
-      <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
-      <i class="fa-brands fa-facebook-messenger massenger-icon"></i>
+      <a href="#" class="contact-btn" aria-label="WhatsApp"><i class="fa-brands fa-square-whatsapp whatsapp-icon"></i></a>
+      <a href="#" class="contact-btn" aria-label="Messenger"><i class="fa-brands fa-facebook-messenger massenger-icon"></i></a>
     </div>
    </div>
-   <div class="item-side-menu d-flex mb-3">
-    <div class="avater-info position-relative">
-      <div class="spinner-grow text-success user-grow" style="width: 10px; height: 10px; margin-left: 2px;" role="status">
-       <span class="visually-hidden">فعال</span>
+   <div class="item-side-menu d-flex mb-2">
+    <div class="avater-info">
+      <div class="position-relative flex-shrink-0">
+        <img class="user-online-img" src="assets/images/term5.jpg" alt="ريم أحمد">
+        <span class="position-absolute bottom-0 end-0 bg-success border border-2 border-white" style="width: 11px; height: 11px; border-radius: 50%;"></span>
       </div>
-      <img class="user-online-img" src="assets/images/term5.jpg" alt="">
-      <h3>ريم أحمد</h3>
+      <div>
+        <h3>ريم أحمد</h3>
+        <span class="d-block text-success" style="font-size: 12px;">متصل الآن</span>
+      </div>
     </div>
     <div class="contact-info">
-      <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
-      <i class="fa-brands fa-facebook-messenger massenger-icon"></i>
+      <a href="#" class="contact-btn" aria-label="WhatsApp"><i class="fa-brands fa-square-whatsapp whatsapp-icon"></i></a>
+      <a href="#" class="contact-btn" aria-label="Messenger"><i class="fa-brands fa-facebook-messenger massenger-icon"></i></a>
     </div>
    </div>
-  
   </div>
 </div>
 <!-- end user-online list  -->
-
-
-
-
-
-
-
-
-<script src="assets/js/datatables.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
-<script src="assets/js/chart.js"></script>
-    <script src="assets/js/bootstrap.js"></script>
+  <script src="assets/js/datatables.js"></script>
+<script src="assets/js/bootstrap.js"></script>
     <script src="assets/js/script.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
     <script>
         $(document).ready(function() {
-     $('.js-example-basic-multiple').select2({
-        tags:true,
-         maximumSelectionLength: 3,
-     });
-     });
+            $('.js-example-basic-multiple').select2({
+                tags: true,
+                maximumSelectionLength: 3,
+                width: '100%',
+                dir: 'rtl',
+                placeholder: 'اختر أو أضف وسوماً'
+            });
+        });
     </script>
-   <script type="importmap">
+
+  <script type="importmap">
     {
         "imports": {
             "ckeditor5": "https://cdn.ckeditor.com/ckeditor5/43.3.1/ckeditor5.js",
@@ -416,87 +473,88 @@
 
 </script>
 
-<script type="module">
+  <script type="module">
     import {
-        ClassicEditor,
-        Essentials,
-        Bold,
-        Italic,
-        Underline,
-        Strikethrough,
-        Subscript,
-        Superscript,
-        Font,
-        Paragraph,
-        CodeBlock,
-        Link,
-        List,
-        Image,
-        ImageToolbar,
-        ImageCaption,
-        ImageStyle,
-        ImageResize,
-        Table,
-        TableToolbar,
-        MediaEmbed,
-        BlockQuote,
-        Alignment,
-        Highlight,
-        RemoveFormat,
-        Heading,
-        TodoList,
-        Indent,
-        IndentBlock
+      ClassicEditor,
+      Essentials,
+      Bold,
+      Italic,
+      Underline,
+      Strikethrough,
+      Subscript,
+      Superscript,
+      Font,
+      Paragraph,
+      CodeBlock,
+      Link,
+      List,
+      Image,
+      ImageToolbar,
+      ImageCaption,
+      ImageStyle,
+      ImageResize,
+      Table,
+      TableToolbar,
+      MediaEmbed,
+      BlockQuote,
+      Alignment,
+      Highlight,
+      RemoveFormat,
+      Heading,
+      TodoList,
+      Indent,
+      IndentBlock
     } from 'ckeditor5';
 
     ClassicEditor
-        .create(document.querySelector('#editor'), {
-            plugins: [
-                Essentials, Bold, Italic, Underline, Strikethrough, Subscript, Superscript, Font, Paragraph, CodeBlock,
-                Link, List, Image, ImageToolbar, ImageCaption, ImageStyle, ImageResize, Table, TableToolbar,
-                MediaEmbed, BlockQuote, Alignment, Highlight, RemoveFormat, Heading, TodoList, Indent, IndentBlock
-            ],
-            toolbar: {
-                items: [
-                    'undo', 'redo',
-                    '|',
-                    'heading',
-                    '|',
-                    'fontfamily', 'fontsize', 'fontColor', 'fontBackgroundColor',
-                    '|',
-                    'bold', 'italic', 'underline', 'strikethrough', 'subscript', 'superscript', 'code',
-                    '|',
-                    'link', 'uploadImage', 'blockQuote', 'codeBlock',
-                    '|',
-                    'alignment',
-                    '|',
-                    'bulletedList', 'numberedList', 'todoList', 'outdent', 'indent',
-                    '|',
-                    'insertTable', 'mediaEmbed',
-                    '|',
-                    'highlight', 'removeFormat'
-                ],
-                shouldNotGroupWhenFull: true
-            },
-            image: {
-                toolbar: [
-                    'imageTextAlternative', 'toggleImageCaption', 'imageStyle:inline', 'imageStyle:block', 'imageStyle:side', 'linkImage'
-                ]
-            },
-            table: {
-                contentToolbar: ['tableColumn', 'tableRow', 'mergeTableCells', 'tableProperties', 'tableCellProperties']
-            },
-            language: {
-                lnguage: 'ar',
-                languageDirection: 'rtl'
-            }
-        })
-        .then(editor => {
-            console.log('Editor was initialized', editor);
-        })
-        .catch(error => {
-            console.error(error);
-        });
-</script>
+      .create(document.querySelector('#editor'), {
+        plugins: [
+          Essentials, Bold, Italic, Underline, Strikethrough, Subscript, Superscript, Font, Paragraph, CodeBlock,
+          Link, List, Image, ImageToolbar, ImageCaption, ImageStyle, ImageResize, Table, TableToolbar,
+          MediaEmbed, BlockQuote, Alignment, Highlight, RemoveFormat, Heading, TodoList, Indent, IndentBlock
+        ],
+        toolbar: {
+          items: [
+            'undo', 'redo',
+            '|',
+            'heading',
+            '|',
+            'fontfamily', 'fontsize', 'fontColor', 'fontBackgroundColor',
+            '|',
+            'bold', 'italic', 'underline', 'strikethrough', 'subscript', 'superscript', 'code',
+            '|',
+            'link', 'uploadImage', 'blockQuote', 'codeBlock',
+            '|',
+            'alignment',
+            '|',
+            'bulletedList', 'numberedList', 'todoList', 'outdent', 'indent',
+            '|',
+            'insertTable', 'mediaEmbed',
+            '|',
+            'highlight', 'removeFormat'
+          ],
+          shouldNotGroupWhenFull: true
+        },
+        image: {
+          toolbar: [
+            'imageTextAlternative', 'toggleImageCaption', 'imageStyle:inline', 'imageStyle:block', 'imageStyle:side', 'linkImage'
+          ]
+        },
+        table: {
+          contentToolbar: ['tableColumn', 'tableRow', 'mergeTableCells', 'tableProperties', 'tableCellProperties']
+        },
+        language: {
+          lnguage: 'ar',
+          languageDirection: 'rtl'
+        }
+      })
+      .then(editor => {
+        console.log('Editor was initialized', editor);
+      })
+      .catch(error => {
+        console.error(error);
+      });
+  </script>
 </body>
+
 </html>
